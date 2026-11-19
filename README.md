@@ -16,7 +16,7 @@ Azure Functions · Storage Queues and Tables · OpenTofu · Python 3.12 · Next.
 
 [fubanx.com](https://fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
 
-### [open-source-solutions](https://github.com/AdrianStudio/open-source-solutions)
+### [fubanx-solutions](https://github.com/AdrianStudio/fubanx-solutions)
 
 The output of FUBANX: remediation scripts and infrastructure modules for problems people reported in the wild, each one reviewed and merged by hand. Organized as `<stack>/<category>/<project>/`, every solution ships with its own README, runs as a dry run by default and needs an explicit flag to change anything.
 
