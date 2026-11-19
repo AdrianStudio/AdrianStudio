@@ -1,70 +1,63 @@
-# Hey, I'm Adrián
+# Adrián Tamargo
 
-Sysadmin L2 at an MSP in Barcelona. I manage 350+ VMs, run mail migrations, and handle multi-tenant identity and security operations across VMware vSphere, Proxmox, Citrix Cloud, and Microsoft 365.
+**Cloud & DevOps Engineer in Barcelona.**
 
-At work, I designed and I'm leading the implementation of a company-wide GitOps platform with GitLab CI, Terraform, Ansible, HashiCorp Vault, and Kubernetes.
+I build and operate cloud infrastructure, define it as code and automate the operational work around it. Most of what I ship is OpenTofu, Terraform, Ansible, Python and PowerShell, on Azure, AWS and my own Proxmox cluster.
 
-At home, I build infrastructure from scratch and break it on purpose.
+Bilingual in English and Spanish.
 
-British and Spanish. Native in both.
+## Featured projects
 
----
+### [FUBANX](https://fubanx.com)
 
-## Things I've Built
+An event-driven SRE agent on Azure Functions. Every morning it reads Hacker News and ops subreddits, scores real operational pain with an LLM, and puts a human in front of every risky decision through Discord triage. Approved cases go to an engineering model that iterates against a deterministic QA wall (Python AST rules, PowerShell parser, `tofu validate`, a README reviewer and a security gate) until the fix ships as a pull request. Each pull request costs about $0.08.
 
-### homelab-as-code *(in progress)*
+Azure Functions · Storage Queues and Tables · OpenTofu · Python 3.12 · Next.js · Discord interactions
 
-Everything I need to rebuild my entire homelab from scratch if the hardware burns tomorrow. Three bare-metal Proxmox nodes (EliteDesk 600 G2 + two ProDesk 400 G3s), 12 LXC/VM services, a K3s cluster, GitOps pipelines, observability, and networking, all as code from a single repo. Three layers: Terraform creates the VMs, Ansible configures them, ArgoCD deploys the services.
+[fubanx.com](https://fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
 
-https://github.com/AdrianStudio/homelab-as-code
+### [open-source-solutions](https://github.com/AdrianStudio/open-source-solutions)
 
-### azure-lab-projects *(in progress)*
+The output of FUBANX: remediation scripts and infrastructure modules for problems people reported in the wild, each one reviewed and merged by hand. Organized as `<stack>/<category>/<project>/`, every solution ships with its own README, runs as a dry run by default and needs an explicit flag to change anything.
 
-Architecture-focused Azure labs built while studying for the AZ-305 certification. Each project starts with a real business scenario, walks through the design decisions with their trade-offs, and ends with a working deployment. First completed project covers RBAC and Key Vault, including the management plane vs data plane separation that most teams get wrong.
+Python · PowerShell · OpenTofu
 
-https://github.com/AdrianStudio/azure-lab-projects
+### [aegis-homelab](https://github.com/AdrianStudio/aegis-homelab)
 
-### k3s-manifest-generator
+My homelab as an engineering project, in active development. OpenTofu provisions one VM per physical Proxmox node from cloud-init templates, and Ansible prepares the OS and bootstraps a three-server K3s cluster with embedded etcd, so losing a node keeps quorum. Design decisions are recorded as ADRs. Backups, observability and GitOps come next.
 
-Python CLI that generates Kubernetes manifests (Deployment, Service, Ingress) via interactive prompt and commits them directly to Gitea, triggering ArgoCD auto-sync to K3s. Cut new service deployments from 15 to 20 minutes of manual YAML to under 2 minutes.
+Proxmox · OpenTofu · Ansible · K3s · Ubuntu Server 24.04
 
-https://github.com/AdrianStudio/k3s-manifest-generator
+### [azure-lab-projects](https://github.com/AdrianStudio/azure-lab-projects)
 
-### aws-core-terraform
+Azure architecture labs that start from a business scenario, compare design options and end in a working deployment: RBAC and Key Vault with data plane separation, network isolation with Private Endpoints and Bastion, and storage lifecycle policies with cost comparison.
 
-Reusable AWS infrastructure deployed with Terraform: VPC with public and private subnets across 2 AZs, EC2, S3 with AES256 encryption, and IAM with least-privilege policies. The entire stack can be created or destroyed with a single command. Complemented with a boto3 Python script for programmatic resource inspection.
+Azure · Entra ID · Key Vault · Virtual Network · Storage
 
-https://github.com/AdrianStudio/aws-core-terraform
+### [aws-core-terraform](https://github.com/AdrianStudio/aws-core-terraform)
 
-### argocd-k3s-gitea
+Modular AWS environment in Terraform: VPC across two availability zones with Flow Logs, EC2 with IMDSv2 and encrypted volumes, a versioned KMS-encrypted S3 bucket, least-privilege IAM and remote state. GitHub Actions runs `terraform validate` and tfsec on every push. A boto3 script covers day-to-day inspection.
 
-Step-by-step guide to deploy ArgoCD on K3s and connect it with a self-hosted Gitea instance. Written because every guide I found assumed GitHub or a managed cluster.
+Terraform · AWS · GitHub Actions · tfsec · Python
 
-https://github.com/AdrianStudio/argocd-k3s-gitea
+## Stack
 
----
-
-## The Homelab
-
-Three bare-metal nodes: an HP EliteDesk 600 G2 as Proxmox master and two HP ProDesk 400 G3s as workers. 12 LXC containers and VMs running Gitea, Nextcloud, Vaultwarden, Pi-hole, Uptime Kuma, and more. K3s cluster with ArgoCD syncing from GitHub, Prometheus, Grafana, Traefik, and Ingress NGINX. Tailscale mesh VPN and Cloudflare Tunnel on tamargo.dev.
-
-I use it daily to test infrastructure changes before applying them at work.
-
----
+| Area | Tools |
+| --- | --- |
+| Cloud | Azure, AWS, Microsoft 365, Entra ID |
+| Infrastructure as Code | OpenTofu, Terraform, Ansible |
+| Containers | Kubernetes, K3s |
+| Virtualization | VMware vSphere, Proxmox, Citrix Cloud |
+| CI/CD and secrets | GitHub Actions, GitLab CI, HashiCorp Vault |
+| Languages | Python, PowerShell, Bash |
 
 ## Certifications
 
-| Cert | Status |
-|------|--------|
-| AZ-900: Microsoft Azure Fundamentals | Obtained |
-| AZ-305: Microsoft Azure Solutions Architect Expert | Studying |
-| AZ-104: Microsoft Azure Administrator | Planned |
-| CKA: Certified Kubernetes Administrator | Planned (Q4 2026) |
-| Cambridge C1 Advanced (English) | Obtained |
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Cambridge C1 Advanced (English)
 
----
+## Contact
 
-## Get in Touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/adrian-tamargo)
-[![Email](https://img.shields.io/badge/tadri05m@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tadri05m@gmail.com)
+[![fubanx.com](https://img.shields.io/badge/fubanx.com-111111?style=flat)](https://fubanx.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/adrian-tamargo/)
+[![Email](https://img.shields.io/badge/adrian%40fubanx.com-555555?style=flat)](mailto:adrian@fubanx.com)
