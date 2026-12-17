@@ -8,13 +8,13 @@ Bilingual in English and Spanish.
 
 ## Featured projects
 
-### [FUBANX](https://fubanx.com)
+### [FUBANX](https://sre.fubanx.com)
 
 An event-driven SRE agent on Azure Functions. Every morning it reads Hacker News and ops subreddits, scores real operational pain with an LLM, and puts a human in front of every risky decision through Discord triage. Approved cases go to an engineering model that iterates against a deterministic QA wall (Python AST rules, PowerShell parser, `tofu validate`, a README reviewer and a security gate) until the fix ships as a pull request. Each pull request costs about $0.08.
 
 Azure Functions · Storage Queues and Tables · OpenTofu · Python 3.12 · Next.js · Discord interactions
 
-[fubanx.com](https://fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
+[fubanx.com](https://sre.fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
 
 ### [fubanx-solutions](https://github.com/AdrianStudio/fubanx-solutions)
 
