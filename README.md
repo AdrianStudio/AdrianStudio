@@ -14,7 +14,7 @@ An event-driven SRE agent on Azure Functions. Every morning it reads Hacker News
 
 Azure Functions · Storage Queues and Tables · OpenTofu · Python 3.12 · Next.js · Discord interactions
 
-[fubanx.com](https://sre.fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
+[sre.fubanx.com](https://sre.fubanx.com) · [AdrianStudio/fubanx](https://github.com/AdrianStudio/fubanx)
 
 ### [fubanx-solutions](https://github.com/AdrianStudio/fubanx-solutions)
 
